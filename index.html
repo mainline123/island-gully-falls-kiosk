@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Island Gully Falls | Welcome</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#051b1b;font-family:Arial,Helvetica,sans-serif;color:white}
+.stage{position:relative;width:100vw;height:100dvh;overflow:hidden;isolation:isolate;background:#102e30}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,25,26,.76),rgba(0,0,0,.08) 32%,rgba(0,0,0,.18) 55%,rgba(0,18,23,.83));z-index:-2}
+.content{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:7vh 5vw 5vh}
+header .eyebrow{font-size:clamp(14px,2.4vh,30px);letter-spacing:.23em;font-weight:700;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(48px,10vh,135px);line-height:.95;margin:2vh 0 1.5vh;text-shadow:0 5px 30px #001b20}
+header .name{font-size:clamp(22px,3.8vh,52px);font-weight:800;letter-spacing:.02em}
+header .tag{font-size:clamp(15px,2.1vh,30px);margin-top:1vh}
+.bottom{width:100%;max-width:850px}
+.touch{font-size:clamp(17px,2.5vh,36px);font-weight:700;letter-spacing:.06em;margin:0 0 2.5vh;animation:pulse 2.6s ease-in-out infinite}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:1.2vh}
+button{min-height:9vh;padding:1.4vh 1vw;background:rgba(0,75,88,.78);border:2px solid rgba(255,255,255,.76);border-radius:18px;color:#fff;font-size:clamp(16px,2.5vh,33px);font-weight:750;backdrop-filter:blur(8px);cursor:pointer}
+button:active{background:#009cb0}footer{font-size:clamp(12px,1.7vh,22px);margin-top:2.4vh;opacity:.88}
+@keyframes pulse{50%{opacity:.55}}
+@media (orientation:landscape){.content{padding:4vh 5vw}h1{font-size:9vh}button{min-height:10vh}nav{max-width:800px;margin:auto}}
+.dialog{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,16,20,.92);padding:7%;z-index:5}
+.dialog.active{display:flex}.panel{max-width:720px;text-align:center}.panel h2{font-size:clamp(35px,6vh,80px)}.panel p{font-size:clamp(20px,3vh,38px);line-height:1.4}.panel button{min-width:220px;margin-top:30px}
+</style></head><body>
+<div class="stage"><video id="bg" autoplay muted loop playsinline preload="auto" poster="waterfall_photo.webp"><source src="background.mp4" type="video/mp4"></video><div class="shade"></div>
+<div class="content"><header><div class="eyebrow">The Authentic Blue Hole Experience</div><h1>WELCOME</h1><div class="name">ISLAND GULLY FALLS</div><div class="tag">Ocho Rios, Jamaica</div></header>
+<div class="bottom"><div class="touch">✦ TOUCH TO EXPLORE ✦</div><nav><button onclick="show('Explore the Falls')">Explore the Falls</button><button onclick="show('Activities & Tours')">Activities & Tours</button><button onclick="show('Tickets & Bookings')">Tickets & Bookings</button><button onclick="show('Visitor Information')">Visitor Information</button></nav><footer>Discover the beauty. Experience the adventure.</footer></div></div>
+<div class="dialog" id="dialog"><div class="panel"><h2 id="section"></h2><p>Interactive section preview — content to be added after approval.</p><button onclick="closePanel()">← Back to Welcome</button></div></div></div>
+<script>const v=document.getElementById('bg');v.play().catch(()=>{});function show(s){document.getElementById('section').textContent=s;document.getElementById('dialog').classList.add('active')}function closePanel(){document.getElementById('dialog').classList.remove('active')}</script></body></html>
